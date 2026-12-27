@@ -1,0 +1,1 @@
+{"schema_version": 1, "current_feature": "feature-1", "features": [{"id": "feature-1", "title": "FastAPI skeleton with health check endpoint", "status": "done", "acceptance": ["GET /health returns 200", "FastAPI app starts without errors"], "implementation": ["app/main.py"], "tests": ["tests/test_health.py"]}]}
